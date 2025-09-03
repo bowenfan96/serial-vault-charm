@@ -244,7 +244,7 @@ def download_service_payload_from_swift_container():
     if not container or not payload:
         return ''
 
-    apt_install('python-swiftclient')
+    apt_install('python3-swiftclient')
 
     try:
         check_call(['swift', '-v', 
